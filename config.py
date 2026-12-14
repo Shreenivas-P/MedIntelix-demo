@@ -1,4 +1,3 @@
-```python
 import os
 import streamlit as st
 from pathlib import Path
@@ -51,4 +50,3 @@ DATABASE_PATH = ROOT_DIR / "mediexplain.db"
 # Generated Reports Directory
 GENERATED_REPORTS_DIR = ROOT_DIR / "generated_reports"
 GENERATED_REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-```
