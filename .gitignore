@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.venv/
+generated_reports/
+*.db
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tmp
+*.pyc
